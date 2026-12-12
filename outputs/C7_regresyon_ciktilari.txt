@@ -1,0 +1,520 @@
+
+========== bilgi egitim temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 645
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error t value   Pr(>|t|)    
+S         -0.038418   0.006035 -6.3664 2.0069e-07 ***
+I(I(S^2))  0.000391   0.000070  5.6078 2.1337e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.287702     Adj. R2: 0.791178
+                 Within R2: 0.158432
+
+========== bilgi egitim TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 627
+Fixed-effects: geo: 37,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value   Pr(>|t|)    
+S         -0.036578   0.006054 -6.04164 6.1143e-07 ***
+I(I(S^2))  0.000374   0.000069  5.38463 4.6186e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.286261     Adj. R2: 0.779728
+                 Within R2: 0.145165
+
+========== bilgi egitim kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 645
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value   Pr(>|t|)    
+S         -0.040530   0.006032 -6.71951 6.7218e-08 ***
+I(I(S^2))  0.000418   0.000074  5.68376 1.6837e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.29454     Adj. R2: 0.788415
+                Within R2: 0.168841
+
+========== bilgi egitim kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 645
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value   Pr(>|t|)    
+S         -0.032525   0.005598 -5.81053 1.1337e-06 ***
+I(I(S^2))  0.000325   0.000065  4.98315 1.4860e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.285216     Adj. R2: 0.781092
+                 Within R2: 0.118246
+
+========== bilgi egitim kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 639
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value   Pr(>|t|)    
+S         -0.037486   0.005729 -6.54360 1.1582e-07 ***
+I(I(S^2))  0.000378   0.000067  5.64562 1.8964e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.284192     Adj. R2: 0.783393
+                 Within R2: 0.148315
+
+========== bilgi gelir temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 293
+Fixed-effects: geo: 28,  yil: 12
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.033798   0.011281 -2.99585 0.0058044 ** 
+I(I(S^2))  0.000440   0.000130  3.38546 0.0021901 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.245983     Adj. R2: 0.833483
+                 Within R2: 0.134673
+
+========== bilgi gelir TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 293
+Fixed-effects: geo: 28,  yil: 12
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.033798   0.011281 -2.99585 0.0058044 ** 
+I(I(S^2))  0.000440   0.000130  3.38546 0.0021901 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.245983     Adj. R2: 0.833483
+                 Within R2: 0.134673
+
+========== bilgi gelir kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 293
+Fixed-effects: geo: 28,  yil: 12
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.033798   0.011281 -2.99585 0.0058044 ** 
+I(I(S^2))  0.000440   0.000130  3.38546 0.0021901 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.245983     Adj. R2: 0.833483
+                 Within R2: 0.134673
+
+========== bilgi gelir kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 293
+Fixed-effects: geo: 28,  yil: 12
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value Pr(>|t|)    
+S         -0.033652   0.011315 -2.97422 0.006120 ** 
+I(I(S^2))  0.000438   0.000130  3.36231 0.002323 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.245866     Adj. R2: 0.833447
+                 Within R2: 0.133862
+
+========== bilgi gelir kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 293
+Fixed-effects: geo: 28,  yil: 12
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.033798   0.011281 -2.99585 0.0058044 ** 
+I(I(S^2))  0.000440   0.000130  3.38546 0.0021901 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.245983     Adj. R2: 0.833483
+                 Within R2: 0.134673
+
+========== bilgi yas temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 627
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.018750   0.009935 -1.88733 0.0669797 .  
+I(I(S^2))  0.000362   0.000131  2.76425 0.0088419 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.436002     Adj. R2: 0.72326 
+                 Within R2: 0.079755
+
+========== bilgi yas TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 609
+Fixed-effects: geo: 37,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.024697   0.009227 -2.67655 0.0111281 *  
+I(I(S^2))  0.000420   0.000125  3.35594 0.0018761 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.42818     Adj. R2: 0.716682
+                Within R2: 0.098184
+
+========== bilgi yas kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 627
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.029726   0.011168 -2.66175 0.0114336 *  
+I(I(S^2))  0.000481   0.000138  3.49105 0.0012624 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.452865     Adj. R2: 0.730189
+                 Within R2: 0.108139
+
+========== bilgi yas kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 627
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S         -0.002487   0.011194 -0.222131  0.82543 
+I(I(S^2))  0.000200   0.000140  1.431857  0.16058 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.442452     Adj. R2: 0.688446
+                 Within R2: 0.05082 
+
+========== bilgi yas kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 612
+Fixed-effects: geo: 38,  yil: 21
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error  t value  Pr(>|t|)    
+S         -0.025633   0.010022 -2.55762 0.0147703 *  
+I(I(S^2))  0.000438   0.000128  3.42513 0.0015181 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.408823     Adj. R2: 0.736606
+                 Within R2: 0.107224
+
+========== randevu egitim temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 230
+Fixed-effects: geo: 37,  yil: 7
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error   t value Pr(>|t|) 
+S         -0.00110   0.015968 -0.068895  0.94545 
+I(I(S^2))  0.00004   0.000150  0.263633  0.79357 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.401211     Adj. R2: 0.691434
+                 Within R2: 9.901e-4
+
+========== randevu egitim TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 223
+Fixed-effects: geo: 36,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S         -0.000864   0.016133 -0.053559  0.95759 
+I(I(S^2))  0.000042   0.000151  0.280282  0.78091 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.406503     Adj. R2: 0.689606
+                 Within R2: 0.001271
+
+========== randevu egitim kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 230
+Fixed-effects: geo: 37,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S         -0.006395   0.019286 -0.331581  0.74213 
+I(I(S^2))  0.000181   0.000192  0.944666  0.35113 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.448607     Adj. R2: 0.696995
+                 Within R2: 0.013872
+
+========== randevu egitim kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 230
+Fixed-effects: geo: 37,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.003688   0.015395  0.239584  0.81201 
+I(I(S^2)) -0.000117   0.000142 -0.828783  0.41269 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.397497     Adj. R2: 0.6356  
+                 Within R2: 0.008111
+
+========== randevu egitim kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 203
+Fixed-effects: geo: 36,  yil: 7
+Standard-errors: Clustered (geo) 
+             Estimate Std. Error  t value Pr(>|t|) 
+S         0.009301248   0.016751 0.555271  0.58224 
+I(I(S^2)) 0.000000396   0.000157 0.002518  0.99801 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.339169     Adj. R2: 0.710729
+                 Within R2: 0.015599
+
+========== randevu gelir temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 126
+Fixed-effects: geo: 26,  yil: 5
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.018824   0.025274  0.744808  0.46333 
+I(I(S^2)) -0.000179   0.000314 -0.569665  0.57399 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.32293     Adj. R2: 0.727343
+                Within R2: 0.012083
+
+========== randevu gelir TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 126
+Fixed-effects: geo: 26,  yil: 5
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.018824   0.025274  0.744808  0.46333 
+I(I(S^2)) -0.000179   0.000314 -0.569665  0.57399 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.32293     Adj. R2: 0.727343
+                Within R2: 0.012083
+
+========== randevu gelir kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 126
+Fixed-effects: geo: 26,  yil: 5
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.042177   0.032230  1.308629  0.20256 
+I(I(S^2)) -0.000278   0.000344 -0.808138  0.42663 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.396706     Adj. R2: 0.677447
+                 Within R2: 0.053153
+
+========== randevu gelir kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 126
+Fixed-effects: geo: 26,  yil: 5
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.009218   0.020999  0.438970  0.66445 
+I(I(S^2)) -0.000163   0.000288 -0.564771  0.57726 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.296735     Adj. R2: 0.725963
+                 Within R2: 0.003518
+
+========== randevu gelir kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 117
+Fixed-effects: geo: 25,  yil: 5
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.007123   0.023261  0.306207  0.76209 
+I(I(S^2)) -0.000087   0.000309 -0.282983  0.77962 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.29628     Adj. R2: 0.730985
+                Within R2: 0.00163 
+
+========== randevu yas temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 231
+Fixed-effects: geo: 37,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.007282   0.016944  0.429790  0.66991 
+I(I(S^2)) -0.000051   0.000153 -0.334406  0.74001 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.438842     Adj. R2: 0.544551
+                 Within R2: 0.002036
+
+========== randevu yas TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 224
+Fixed-effects: geo: 36,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.009063   0.016971  0.534040  0.59669 
+I(I(S^2)) -0.000049   0.000152 -0.324731  0.74732 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.440823     Adj. R2: 0.423362
+                 Within R2: 0.003963
+
+========== randevu yas kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 231
+Fixed-effects: geo: 37,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.011718   0.018597  0.630117  0.53260 
+I(I(S^2)) -0.000034   0.000165 -0.207336  0.83692 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.521763     Adj. R2: 0.47765 
+                 Within R2: 0.007302
+
+========== randevu yas kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 231
+Fixed-effects: geo: 37,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.002879   0.015844  0.181683  0.85685 
+I(I(S^2)) -0.000074   0.000149 -0.494852  0.62371 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.40157     Adj. R2: 0.554742
+                Within R2: 0.002673
+
+========== randevu yas kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 210
+Fixed-effects: geo: 36,  yil: 7
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S         -0.002054   0.016593 -0.123800  0.90218 
+I(I(S^2))  0.000017   0.000149  0.111246  0.91206 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.386453     Adj. R2: 0.625057
+                 Within R2: 1.646e-4
+
+========== kayit egitim temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 78
+Fixed-effects: geo: 26,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error  t value Pr(>|t|) 
+S         0.000539   0.013851 0.038935  0.96925 
+I(I(S^2)) 0.000031   0.000130 0.234346  0.81663 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.312774     Adj. R2: 0.786374
+                 Within R2: 0.00455 
+
+========== kayit egitim TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 75
+Fixed-effects: geo: 25,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error  t value Pr(>|t|) 
+S          3.5e-04   0.014000 0.024999  0.98026 
+I(I(S^2))  2.8e-05   0.000128 0.219901  0.82781 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.318489     Adj. R2: 0.781994
+                 Within R2: 0.003337
+
+========== kayit egitim kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 78
+Fixed-effects: geo: 26,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error  t value Pr(>|t|) 
+S         0.000539   0.013851 0.038935  0.96925 
+I(I(S^2)) 0.000031   0.000130 0.234346  0.81663 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.312774     Adj. R2: 0.786374
+                 Within R2: 0.00455 
+
+========== kayit egitim kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 78
+Fixed-effects: geo: 26,  yil: 3
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.006203   0.010227  0.606524  0.54964 
+I(I(S^2)) -0.000015   0.000094 -0.161329  0.87313 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.271501     Adj. R2: 0.82993 
+                 Within R2: 0.013586
+
+========== kayit egitim kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 78
+Fixed-effects: geo: 26,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error  t value Pr(>|t|) 
+S         0.000539   0.013851 0.038935  0.96925 
+I(I(S^2)) 0.000031   0.000130 0.234346  0.81663 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.312774     Adj. R2: 0.786374
+                 Within R2: 0.00455 
+
+========== kayit yas temel ==========
+OLS estimation, Dep. Var.: lor
+Observations: 84
+Fixed-effects: geo: 28,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error   t value Pr(>|t|) 
+S          5.5e-05   0.011670  0.004728  0.99626 
+I(I(S^2)) -5.0e-05   0.000121 -0.410654  0.68457 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.272     Adj. R2: 0.75213 
+              Within R2: 0.010654
+
+========== kayit yas TR_haric ==========
+OLS estimation, Dep. Var.: lor
+Observations: 81
+Fixed-effects: geo: 27,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error   t value Pr(>|t|) 
+S         -9.4e-05   0.011846 -0.007913  0.99375 
+I(I(S^2)) -5.2e-05   0.000122 -0.428841  0.67157 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.276835     Adj. R2: 0.694604
+                 Within R2: 0.011715
+
+========== kayit yas kirp_0.1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 84
+Fixed-effects: geo: 28,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error   t value Pr(>|t|) 
+S          5.5e-05   0.011670  0.004728  0.99626 
+I(I(S^2)) -5.0e-05   0.000121 -0.410654  0.68457 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.272     Adj. R2: 0.75213 
+              Within R2: 0.010654
+
+========== kayit yas kirp_1 ==========
+OLS estimation, Dep. Var.: lor
+Observations: 84
+Fixed-effects: geo: 28,  yil: 3
+Standard-errors: Clustered (geo) 
+           Estimate Std. Error   t value Pr(>|t|) 
+S          0.002335   0.011885  0.196481  0.84571 
+I(I(S^2)) -0.000069   0.000124 -0.558519  0.58109 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.272701     Adj. R2: 0.750259
+                 Within R2: 0.010379
+
+========== kayit yas kirpilan_cikarildi ==========
+OLS estimation, Dep. Var.: lor
+Observations: 84
+Fixed-effects: geo: 28,  yil: 3
+Standard-errors: Clustered (geo) 
+          Estimate Std. Error   t value Pr(>|t|) 
+S          5.5e-05   0.011670  0.004728  0.99626 
+I(I(S^2)) -5.0e-05   0.000121 -0.410654  0.68457 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.272     Adj. R2: 0.75213 
+              Within R2: 0.010654

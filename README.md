@@ -1,128 +1,96 @@
+# Digital health inequalities in Europe
 
-# Digital Health Inequalities in Europe
+Replication package for the article:
 
-## Associated Research Article
+> Metin HG. Absolute and relative inequalities in the diffusion of digital health services: testing the inverse equity hypothesis in European countries. (Submitted manuscript.)
 
-**Absolute and relative inequalities in the diffusion of digital health services: testing the inverse equity hypothesis in European countries**
+The analysis tests whether gaps in digital health use between education, income and age groups follow the inverse equity hypothesis. It uses Eurostat survey data for European countries, including Türkiye.
 
-## Author
+## Contents
 
-Hilal Gurbet Metin, PhD  
-Istanbul Nisantasi University, Türkiye
-
-## Overview
-
-This repository contains R scripts developed to investigate absolute and relative inequalities in the diffusion of digital health services across European countries.
-
-The study examines whether socioeconomic and age-related inequalities change as digital health services become more widely adopted, with particular attention to the inverse equity hypothesis.
-
-## Data Source
-
-- Provider: Eurostat
-- Dataset: isoc_ci_ac_i
-- Study period: 2003–2025
-- Geographical coverage: 38 European countries, including Türkiye
-- Data structure: Unbalanced country-year panel
-
-[Eurostat Data Browser](https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=en)
-
-## Digital Health Indicators
-
-| Indicator | Eurostat code |
+| Path | What it is |
 |---|---|
-| Seeking health information online | I_IHIF |
-| Making medical appointments online | I_IUMAPP |
-| Accessing personal health records online | I_IUAPR |
+| `analysis.R` | The only analysis script. Runs every step from raw data to tables and figures. |
+| `data/raw/isoc_ci_ac_i_extract.csv` | The Eurostat extract used in the article. |
+| `outputs/` | All results: CSV tables, regression output, session info and figures. |
+| `renv.lock` | Exact R and package versions. |
+| `CITATION.cff` | How to cite this package. |
 
-## Dimensions of Inequality
+## Data
 
-- Educational attainment
-- Household income
-- Age
+Eurostat table `isoc_ci_ac_i` (Individuals - internet activities), unit `PC_IND` (percentage of individuals).
 
-Absolute inequalities are measured using percentage-point differences, while relative inequalities are measured using log odds ratios.
+Indicators:
+- `I_IHIF` seeking health information online
+- `I_IUMAPP` making an appointment with a practitioner via a website or app
+- `I_IUAPR` accessing personal health records online
 
-## Statistical Methods
+Groups: total (`IND_TOTAL`), education (`I0_2`, `I5_8`), income quartiles (`HHI_Q1`, `HHI_Q4`) and age (`Y16_24`, `Y25_34`, `Y35_44`, `Y45_54`, `Y55_64`, `Y65_74`, `Y25_64`).
 
-- Descriptive and comparative analysis
-- Two-way fixed-effects regression
-- Quadratic regression specifications
-- Country-clustered standard errors
-- Joint Wald tests
-- Lind–Mehlum U-shape tests
-- Wild cluster bootstrap with 999 replications
-- Constant odds ratio analytical benchmarks
-- Sensitivity analyses
-- Leave-one-country-out prediction models
+Eurostat data are published under the Creative Commons Attribution 4.0 licence (CC BY 4.0), © European Union. Eurostat revises its tables. For this reason the extract used in the article is stored in `data/raw/`. If you delete it, the script downloads the current table, and some numbers may differ slightly.
 
-## Repository Structure
+## How to run
 
-| File | Description |
+1. Install R (version 4.5.2 was used) and RStudio.
+2. Open `digital-health-inequalities-europe.Rproj`.
+3. In the console run `renv::restore()` to install the exact package versions.
+4. Run `source("analysis.R")`.
+
+The full run takes about 5 to 15 minutes, mostly for the bootstrap (999 replications). For a quick test, run `Sys.setenv(N_BOOT = "19")` first. The seed is fixed (`20261209`).
+
+## Where each result comes from
+
+| Article | File in `outputs/` |
 |---|---|
-| 01_revision_analysis.R | Preliminary revision analyses, relative inequality models, marginal effects and age-related predictions |
-| 02_independent_validation.R | Independent data retrieval, data validation, robustness analyses, analytical benchmarks and graphical outputs |
-| README.md | Research documentation |
+| Table 1 (absolute gaps: peaks and Lind-Mehlum test) | `C9_tablo2_mutlak.csv` |
+| Table 2 (relative gaps: joint tests and change per 10 points) | `C9_tablo3_marjinal.csv`, `C4_saglamlik_tum_modeller.csv` (rows `varyant = temel`) |
+| Table 3 (age gap in Türkiye vs expected) | `C6_aralik_disi_ve_TR.csv` |
+| Data coverage | `C1_veri_denetimi.csv`, `C1_model_kapsami.csv` |
+| Figure 1 | `Figure_1.png`, `Figure_1.tiff` |
+| Figure 2 | `Figure_2.png`, `Figure_2.tiff`, data in `C5_alti_yas_profili.csv` |
+| Supplementary: constant odds ratio reference | `C2_analitik_referans.csv`, `C2_baslangic_OR_ceyrekleri.csv` |
+| Supplementary: U test and turning points | `C3_U_testi_donum_noktasi.csv` |
+| Supplementary: robustness and wild cluster bootstrap | `C4_saglamlik_tum_modeller.csv` |
+| Supplementary: Table S9 and Figure S1 | `C6_LOO_ongoru_tum_ulkeler.csv`, `C6_aralik_disi_ve_TR.csv`, `Figure_S1.png` |
+| Full regression output | `C7_regresyon_ciktilari.txt` |
+| R session information | `C8_oturum.txt` |
+| Flagged Eurostat observations | `C1_bayrakli_gozlemler.csv` |
 
-## Software Requirements
+## Codebook
 
-The scripts were developed using R and RStudio.
+Column names in the output files are in Turkish.
 
-Required R packages:
+| Column | Meaning |
+|---|---|
+| `geo`, `yil` | country code, year |
+| `gosterge` | service: `bilgi` health information, `randevu` appointments, `kayit` health records |
+| `boyut` | dimension: `egitim` education, `gelir` income, `yas` age 16-24 vs 65-74, `yas_25_64` age 25-64 vs 65-74 |
+| `S` | national use (% of individuals) |
+| `gap` | absolute gap, advantaged minus disadvantaged group (percentage points) |
+| `lor` | log odds ratio, advantaged vs disadvantaged group |
+| `m` | simple mean of the two groups' use (%) |
+| `n`, `ulke`, `gozlem` | observations, countries, observations |
+| `tepe`, `donum` | turning point (peak) of the fitted quadratic |
+| `alt`, `ust` | lower and upper limit of a 95% interval |
+| `egim`, `t` | slope and its t statistic |
+| `LM_p` | Lind-Mehlum test p value |
+| `wald_p`, `wcb_p` | Wald test p value, wild cluster bootstrap p value |
+| `etki10`, `etki10_S25`... | effect of a 10-point rise in national use on the log odds ratio, at the stated level of use |
+| `varyant` | robustness variant: `temel` main, `TR_haric` without Türkiye, `kirp_0.1` and `kirp_1` other bounds, `kirpilan_cikarildi` bounded observations removed |
+| `beklenen`, `gozlenen`, `artik` | expected, observed, residual |
+| `havuz`, `kesit` | pooled model, latest-year cross-section |
+| `havuz_disi`, `kesit_disi` | outside the prediction interval: `UST` above, `ALT` below |
+| `sira` | rank |
+| `bayrak` | Eurostat flag (`u` low reliability, `b` break in series) |
 
-- eurostat
-- dplyr
-- tidyr
-- readr
-- stringr
-- fixest
-- ggplot2
+## Use of AI tools
 
-Install the required packages using:
+Claude (Anthropic) and ChatGPT (OpenAI) were used to help write and check the code and to edit the text. The author checked all code and results and takes full responsibility for them.
 
-```r
-install.packages(c(
-  "eurostat", "dplyr", "tidyr",
-  "readr", "stringr", "fixest", "ggplot2"
-))
-```
+## Licence
 
-## Running the Analysis
+Code: MIT licence (see `LICENSE.md`). Data: CC BY 4.0, © European Union (Eurostat).
 
-Open the repository as an RStudio project and run:
+## Contact
 
-```r
-source("02_independent_validation.R")
-```
-
-The independent validation script retrieves data directly from Eurostat and generates analytical outputs in the `cikti/C/` directory.
-
-The preliminary revision script requires a previously generated input file:
-
-`cikti/03_esitsizlik_olculeri.csv`
-
-This input is not currently included in the repository.
-
-## Reproducibility
-
-The independent validation script uses fixed Eurostat indicator codes and a predefined random seed.
-
-Eurostat data may be revised over time. Consequently, analyses using newly downloaded data may differ from the original manuscript results.
-
-The complete replication package is currently under preparation and validation.
-
-## Data Availability and Ethics
-
-The research uses publicly available, aggregated secondary data from Eurostat. No individual-level patient records or identifiable personal data are used.
-
-## Citation
-
-Citation information and a persistent Zenodo DOI will be added following the release of the validated replication package.
-
-## License
-
-A software license will be specified before public release.
-
-## Repository Status
-
-Under development — manuscript-associated research code.
-
+Hilal Gurbet Metin, İstanbul Nişantaşı University, Vocational School of Health Services.

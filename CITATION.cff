@@ -1,16 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it."
-title: "Digital Health Inequalities in Europe"
+message: "If you use this code or data, please cite it as below."
+title: "Digital health inequalities in Europe: replication package"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
 type: software
 authors:
-  - family-names: "Metin"
-    given-names: "Hilal Gurbet"
-    affiliation: "Istanbul Nisantasi University"
+  - family-names: Metin
+    given-names: Hilal Gurbet
+    affiliation: "İstanbul Nişantaşı University"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
 repository-code: "https://github.com/hilalgurbetciftci/digital-health-inequalities-europe"
+abstract: >-
+  R code and Eurostat data that reproduce the analysis of absolute and
+  relative inequalities in digital health use in European countries,
+  testing the inverse equity hypothesis.
 keywords:
   - digital health
   - health inequalities
   - inverse equity hypothesis
-  - health economics
   - Eurostat
-  - R
+  - Europe
+  - Türkiye

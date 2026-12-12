@@ -1,6 +1,7 @@
-.Rproj.user
 .Rhistory
 .RData
-.httr-oauth
+.Rproj.user/
+renv/library/
+renv/staging/
+renv/local/
 .DS_Store
-.quarto
